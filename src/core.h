@@ -45,9 +45,9 @@
 #endif
 
 // Define CPU
-#if defined( __x86_64__ ) || defined( _M_X64 ) || defined( __i386__ ) || defined( _M_IX86 )
+#if defined( __x86_64__ ) || (defined( _M_X64 ) && !(defined( _M_ARM64 ) || defined( _M_ARM64EC ))) || defined( __i386__ ) || defined( _M_IX86 )
 	#define B2_CPU_X86_X64
-#elif defined( __aarch64__ ) || defined( _M_ARM64 ) || defined( __arm__ ) || defined( _M_ARM )
+#elif defined( __aarch64__ ) || defined( _M_ARM64 ) || defined( _M_ARM64EC ) || defined( __arm__ ) || defined( _M_ARM )
 	#define B2_CPU_ARM
 #elif defined( __EMSCRIPTEN__ )
 	#define B2_CPU_WASM

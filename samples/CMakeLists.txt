@@ -30,7 +30,7 @@ FetchContent_MakeAvailable(glfw)
 # https://gist.github.com/jeffamstutz/992723dfabac4e3ffff265eb71a24cd9
 # Modified to pin to a specific imgui release
 FetchContent_Populate(imgui
-	URL https://github.com/ocornut/imgui/archive/refs/tags/v1.91.3.zip
+	URL https://github.com/ocornut/imgui/archive/refs/tags/v1.92.6.zip
 	SOURCE_DIR ${CMAKE_SOURCE_DIR}/build/imgui
 )
 
